@@ -20,7 +20,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261120">
+    <link rel="stylesheet" href="style.css?v=20261206">
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
     <link rel="stylesheet" href="a11y.css?v=1">
     <script src="a11y-widget.js?v=1" defer></script>
@@ -125,24 +125,21 @@
     </section>
 
     <!-- Who -->
-    <section id="clients" class="section clients-section">
-        <div class="container clients-grid">
-            <div class="clients-photo">
-                <img src="images/clients-lecture.jpg" alt="מרצה מול קבוצת משתתפים באולם" width="1672" height="941" loading="lazy">
-            </div>
-            <div>
+    <section id="clients" class="section clients-section" aria-labelledby="clients-title">
+        <div class="container">
+            <div class="section-head">
                 <span class="kicker">למי זה מתאים</span>
-                <h2 class="section-title align-start">מכיר את העולם החרדי מבפנים</h2>
-                <p class="clients-lead">מוסד חינוכי בציבור החרדי פועל בתוך מערכת ייחודית של ערכים, הנהגה רוחנית, הורים וקהילה. ייעוץ שלא מכיר את כל אלה מתקשה להחזיק בשטח – ולכן הליווי נבנה בשפה, בקצב ובערכים של המוסד.</p>
-                <ul class="clients-list">
-                    <li>תלמודי תורה ובתי ספר</li>
-                    <li>סמינרים ומוסדות לבנות</li>
-                    <li>ישיבות ומסגרות לנוער</li>
-                    <li>עמותות וארגונים חברתיים</li>
-                    <li>חינוך בלתי פורמלי</li>
-                    <li>רשויות ומחלקות חינוך</li>
-                </ul>
+                <h2 id="clients-title" class="section-title">מכיר את העולם החרדי מבפנים</h2>
+                <p class="section-subtitle">מוסד חינוכי בציבור החרדי פועל בתוך מערכת ייחודית של ערכים, הנהגה רוחנית, הורים וקהילה. ייעוץ שלא מכיר את כל אלה מתקשה להחזיק בשטח – ולכן הליווי נבנה בשפה, בקצב ובערכים של המוסד.</p>
             </div>
+            <ul class="clients-list" role="list">
+                <li>תלמודי תורה ובתי ספר</li>
+                <li>סמינרים ומוסדות לבנות</li>
+                <li>ישיבות ומסגרות לנוער</li>
+                <li>עמותות וארגונים חברתיים</li>
+                <li>חינוך בלתי פורמלי</li>
+                <li>רשויות ומחלקות חינוך</li>
+            </ul>
         </div>
     </section>
 
